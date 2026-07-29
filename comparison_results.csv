@@ -1,0 +1,4 @@
+Model,Accuracy,Training Time (Seconds)
+Before Tuning,100.0,0.01
+GridSearchCV,100.0,4.68
+RandomizedSearchCV,100.0,0.18
